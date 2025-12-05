@@ -2,4 +2,7 @@
 1. [Step 1](#step-1)
 
 ## Step 1
-This is a sample step 1
+Clone repository from GitHub
+(TODO)
+
+## Step 2
