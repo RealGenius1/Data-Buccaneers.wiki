@@ -1,4 +1,6 @@
 # Installation and Setup
+## Video Tutorial
+INSERT VIDEO HERE
 1. Manual
 > 1. [Clone Repository](#1-clone-repository)
 > 2. [Navigate to Root](#2-navigate-to-root)
