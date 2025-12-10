@@ -39,11 +39,11 @@ TODO
 
 ### 1. Navigate to UI folder
 Enter command:
-<br /> 'cd .\src\app\ui\'
+<br /> `cd .\src\app\ui\`
 
 ### 2. Start Application
 Enter command:
-<br /> 'py .\ui.py'
+<br /> `py .\ui.py`
 
 ## Automatic
 TODO
