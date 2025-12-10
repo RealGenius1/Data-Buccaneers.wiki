@@ -1,25 +1,30 @@
 # Installation and Setup
-1. [Step 1](#step-1)
-2. [Step 2](#step-2)
-3. [Step 3](#step-3)
-4. [Step 4](#step-4)
+1. Manual
+> 1. [Clone Repository](#1-clone-repository)
+> 2. [Navigate to Root](#2-navigate-to-root)
+> 3. [Open Terminal](#3-open-terminal)
+> 4. [Pip Install](#4-pip-install)
+2. Automatic
 
 # Running the Application
-1. 
+1. Manual
+> 1. [Navigate to UI Folder](#1-navigate-to-UI-folder)
+> 2. [Navigate to Root](#2-start-application)
+2. Automatic
 
 # Installation 
 ## Manual
-### Clone Repository
+### 1. Clone Repository
 Clone repository from GitHub
 (TODO)
 
-### Navigate to Root
+### 2. Navigate to Root
 Open root folder
 
-### Open terminal
+### 3. Open Terminal
 Open terminal on root folder
 
-### PIP3 Install
+### 4. Pip Install
 Enter command:
 <br /> `pip3 install -r ./TEXTrequirments.txt`
 
@@ -30,11 +35,11 @@ TODO
 
 ## Manual
 
-### Navigate to UI folder
+### 1. Navigate to UI folder
 Enter command:
 <br /> 'cd .\src\app\ui\'
 
-### Start Application
+### 2. Start Application
 Enter command:
 <br /> 'py .\ui.py'
 
