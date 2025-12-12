@@ -1,5 +1,5 @@
 # PRB-to-Excel
-1. [Installation](https://github.com/RealGenius1/Data-Buccaneers/wiki/Installation)
+1. [Installation and Setup](https://github.com/RealGenius1/Data-Buccaneers/wiki/Installation-and-Setup)
 2. [Usage Instructions](https://github.com/RealGenius1/Data-Buccaneers/wiki/Usage-Instructions)
 3. [Troubleshooting](https://github.com/RealGenius1/Data-Buccaneers/wiki/Troubleshooting)
 ## What is PRB-to-Excel?
