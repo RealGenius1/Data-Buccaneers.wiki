@@ -20,13 +20,14 @@ INSERT VIDEO HERE
 Clone repository from GitHub
 (TODO)
 
-### 2. Navigate to Root
-Open root folder
+### 2. Open VsCode
 
-### 3. Open Terminal
+### 3. Open folder of GitHub Repository
+
+### 4. Open Terminal
 Open terminal on root folder
 
-### 4. Pip Install
+### 5. Pip Install
 Enter command:
 <br /> `pip3 install -r ./TEXTrequirments.txt`
 
@@ -37,11 +38,16 @@ TODO
 
 ## Manual
 
-### 1. Navigate to UI folder
+### 1. Open VsCode
+
+### 2. Open a new Terminal
+Click the terminal button on the top bar, then hit new terminal
+
+### 3. Navigate to UI folder
 Enter command:
 <br /> `cd .\src\app\ui\`
 
-### 2. Start Application
+### 4. Start Application
 Enter command:
 <br /> `py .\ui.py`
 
