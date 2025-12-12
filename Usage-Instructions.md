@@ -13,7 +13,7 @@
 > 3. [Click Generate Excel Button](#3-click-generate-excel-button)
 > 4. [Navigate to the Each Group Folder](#4-navigate-to-the-each-group-folder)
 
-## How to use the software
+# How to use the software
 ## Transfer Individual Group PRBs
 ### 1. Click Choose Individual PRB Group Folder Button
 ### 2. Navigate to the Individual Group Folder
