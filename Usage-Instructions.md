@@ -1,5 +1,17 @@
 # Usage Instructions
 ## Video Tutorial
+
+## Transfer Individual Group PRBs
+1.
+2.
+3.
+4.
+## Transfer All Folder at Once
+1.
+2.
+3.
+4.
+
 ## How to use the software
 ## Transfer Individual Group PRBs
 ### 1. Click Choose Individual PRB Group Folder Button
