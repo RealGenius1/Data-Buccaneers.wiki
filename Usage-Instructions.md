@@ -1,8 +1,10 @@
-# Usage Instructions
+
 ## Video Tutorial
 
+# Usage Instructions
+
 ## Transfer Individual Group PRBs
-1.
+1. [Clone Repository](#1-clone-repository)
 2.
 3.
 4.
