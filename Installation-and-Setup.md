@@ -11,8 +11,8 @@ INSERT VIDEO HERE
 
 # Running the Application
 1. Manual
-> 1. [Navigate to UI Folder](#1-navigate-to-UI-folder)
-> 2. [Navigate to Root](#2-start-application)
+> 1. [Navigate to UI Folder](#1-navigate-to-ui-folder)
+> 2. [Start Application](#2-start-application)
 2. Automatic
 
 # Installation 
@@ -45,18 +45,11 @@ TODO
 # Running the Application
 
 ## Manual
-
-### 1. Open VsCode
-
-### 2. Open a new Terminal
-1. Click the terminal button on the top bar
-2. Click new terminal
-
-### 3. Navigate to UI folder
-Enter command:
+### 1. Navigate to UI folder
+In the terminal enter the command:
 <br /> `cd .\src\app\ui\`
 
-### 4. Start Application
+### 2. Start Application
 Enter command:
 <br /> `py .\ui.py`
 
