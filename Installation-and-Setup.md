@@ -3,9 +3,10 @@ INSERT VIDEO HERE
 # Installation and Setup
 1. Manual
 > 1. [Clone Repository](#1-clone-repository)
-> 2. [Navigate to Root](#2-navigate-to-root)
-> 3. [Open Terminal](#3-open-terminal)
-> 4. [Pip Install](#4-pip-install)
+> 2. [Open VsCode](#2-open-vscode)
+> 3. [Open folder of GitHub repository](#3-open-folder-of-github-repository)
+> 4. [Open Terminal](#4-open-terminal)
+> 5. [Pip Install](#5-pip-install)
 2. Automatic
 
 # Running the Application
@@ -24,17 +25,17 @@ Clone repository from GitHub. For more information [click here](https://docs.git
 2. Type VsCode
 3. Click open
 
-### 3. Open folder of GitHub Repository
+### 3. Open folder of GitHub repository
 1. Click File on the menu bar
 2. Click Open Folder in the drop down
 3. Navigate to the repository folder on the computer
 4. Click Select Folder
 
-### 4. Open Terminal
+### 4. Open terminal
 1. Click the terminal button on the top bar
 2. Click new terminal
 
-### 5. Pip Install
+### 5. Pip install
 Enter command:
 <br /> `pip3 install -r ./TEXTrequirments.txt`
 
