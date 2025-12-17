@@ -40,10 +40,10 @@ Enter command:
 
 ### 2. PyInstaller
 1. Windows
-Enter command in terminal:
+<br /> Enter command in terminal:
 <br /> `pyinstaller --onefile --name PRBtoExcel --noconsole --add-data ".\src\app\ui;." .\src\app\ui\ui.py`
 2. Mac
-Enter command in terminal:
+<br /> Enter command in terminal:
 <br /> `pyinstaller --onefile --noupx --name PRBtoExcel --noconsole --add-data "./src/app/ui:." ./src/app/ui/ui.py`
 
 ### 3. Navigate to dist folder
