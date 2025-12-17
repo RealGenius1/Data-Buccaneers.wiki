@@ -40,7 +40,7 @@ Enter command:
 # Running the Application
 
 ## Manual
-### 1. Make Virtual Environment
+### 1. Make virtual environment
 
 ### 2. PyInstaller
 Enter command in terminal:
