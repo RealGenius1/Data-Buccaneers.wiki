@@ -7,13 +7,11 @@ INSERT VIDEO HERE
 > 3. [Open folder of GitHub repository](#3-open-folder-of-github-repository)
 > 4. [Open Terminal](#4-open-terminal)
 > 5. [Pip Install](#5-pip-install)
-2. Automatic
 
 # Running the Application
 1. Manual
 > 1. [Navigate to UI Folder](#1-navigate-to-ui-folder)
 > 2. [Start Application](#2-start-application)
-2. Automatic
 
 # Installation 
 ## Manual
@@ -39,20 +37,15 @@ Clone repository from GitHub. For more information [click here](https://docs.git
 Enter command:
 <br /> `pip3 install -r ./TEXTrequirments.txt`
 
-## Automatic
-TODO
-
 # Running the Application
 
 ## Manual
-### 1. Navigate to UI folder
-In the terminal enter the command:
-<br /> `cd .\src\app\ui\`
+### 1. Make Virtual Environment
 
-### 2. Start Application
-Enter command:
-<br /> `py .\ui.py`
+### 2. PyInstaller
+Enter command in terminal:
+<br /> `pyinstaller --onefile --name PRBtoExcel --noconsole --add-data ".\src\app\ui;." .\src\app\ui\ui.py`
 
-## Automatic
-TODO
+### 3. Navigate to dist folder
+Congratulations your executable is here
 
