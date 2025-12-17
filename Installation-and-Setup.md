@@ -8,8 +8,9 @@ INSERT VIDEO HERE
 5. [Pip Install](#5-pip-install)
 
 # Running the Application
-1. [Navigate to UI Folder](#1-navigate-to-ui-folder)
-2. [Start Application](#2-start-application)
+1. [Make virtual environment](#1-make-virtual-environment)
+2. [PyInstaller](#2-pyinstaller)
+3. [Navigate to dist folder](#3-navigate-to-dist-folder)
 
 # Installation 
 ### 1. Clone Repository
