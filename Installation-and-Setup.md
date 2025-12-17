@@ -39,8 +39,12 @@ Enter command:
 ### 1. Make virtual environment
 
 ### 2. PyInstaller
+1. Windows
 Enter command in terminal:
 <br /> `pyinstaller --onefile --name PRBtoExcel --noconsole --add-data ".\src\app\ui;." .\src\app\ui\ui.py`
+2. Mac
+Enter command in terminal:
+<br /> `pyinstaller --onefile --noupx --name PRBtoExcel --noconsole --add-data "./src/app/ui:." ./src/app/ui/ui.py`
 
 ### 3. Navigate to dist folder
 Congratulations your executable is here
