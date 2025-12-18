@@ -1,6 +1,8 @@
 
 # Video Tutorial
 
+[Watch this video for a usage guide!](https://youtu.be/uIU8hbRCVN4)
+
 # Usage Instructions
 1. Transfer Individual Group PRBs
 > 1. [Click Choose Individual PRB Group Folder Button](#1-click-choose-individual-prb-group-folder-button)
