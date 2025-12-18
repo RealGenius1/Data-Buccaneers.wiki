@@ -1,7 +1,7 @@
 
 # Video Tutorial
 
-[Watch this video for a usage guide!](https://youtu.be/uIU8hbRCVN4)
+[Watch this video for a usage guide!](https://youtu.be/FVO7hEj_IoI)
 
 # Usage Instructions
 1. Transfer Individual Group PRBs
