@@ -1,5 +1,9 @@
 # Video Tutorial
-INSERT VIDEO HERE
+
+[Check out this installation video!](https://youtu.be/Lzd8aptrpco)
+
+[<img width="300" height="200" alt="Screenshot 2025-12-17 at 11 32 53 AM" src="https://github.com/user-attachments/assets/26444ddc-0d1a-438c-82b2-be568a03b2b4" />](https://youtu.be/Lzd8aptrpco)
+
 # Installation and Setup
 1. [Clone Repository](#1-clone-repository)
 2. [Open VsCode](#2-open-vscode)
